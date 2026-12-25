@@ -6,6 +6,11 @@
 - **Deneme Haberi Gönder** ile ayarınızı hemen sınarsınız.
 - Yeni sürüm çıkınca modülün ekranında yazar.
 
+### Düzeltme, 25 Aralık 2026
+
+- **Deneme Haberi Gönder** haberi sıraya koymaz, hemen gönderir ve gerçek sonucu yazar.
+- Haber bazı alıcılara gitmezse ekranda görünür.
+
 ## 0.1.0, 25 Aralık 2026
 
 İlk sürüm.
