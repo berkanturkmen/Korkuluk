@@ -26,9 +26,9 @@ Müşterilerinizin sitelerini her gün denetleyen, sorunluları size gösteren W
             <p>Siteleri tek tek eklemezsiniz, WISECP’deki hizmetlerden alır.</p>
         </td>
         <td width="50%" valign="top">
-            <img src="ekran/ekran-4.png" width="100%" alt="Süresi biten SSL">
-            <h3>Ne Yapacağınızı Yazar</h3>
-            <p>Her sorunun altında tek cümlelik bir öneri bulunur.</p>
+            <img src="ekran/ekran-4.png" width="100%" alt="Haber ayarı">
+            <h3>Hemen Haber Verir</h3>
+            <p>Site bozulunca ve düzelince e-posta veya Telegram mesajı alırsınız.</p>
         </td>
     </tr>
 </table>
@@ -37,20 +37,25 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 
 ## Kurulum
 
-1. Sağdaki **Releases** (sürümler) bölümünden `Korkuluk-0.1.0.zip` dosyasını indirin.
+1. Sağdaki **Releases** (sürümler) bölümünden `Korkuluk-0.2.0.zip` dosyasını indirin.
 2. WISECP’de **Araçlar → Eklentiler** sayfasını açın, **Yeni Eklenti Yükle** ile bu dosyayı seçin.
 3. Modülü etkinleştirin. Sol menüde **Domatesli** başlığının altında açılır.
 4. WISECP’de **Ayarlar → Otomasyon** sayfasını açın ve zamanlanmış görevlerin çalıştığını denetleyin. Modül bilgilerini bu görevlerle yeniler.
+
+## Güncelleme
+
+Yeni sürüm çıkınca modülün ekranında yazar. Yeni dosyayı aynı yerden, **Yeni Eklenti Yükle** ile yükleyin. Kayıtlarınız ve ayarlarınız yerinde kalır.
 
 ## Başlarken
 
 1. Siteleriniz birden fazla sunucudaysa diğer IP adreslerini **Ayarlar**’a yazın.
 2. SSL bitmeden kaç gün önce uyarılacağınızı seçin. Başlangıçta 14 gündür.
-3. **Sorunlar** listesine bakın. İlgilenmediğiniz siteyi gizleyebilirsiniz.
+3. **Sorun Çıkınca Haber Ver**’i açın ve **Deneme Haberi Gönder**’e basın. Telegram için botunuzu WISECP’nin **Bildirim Ayarları**’ndan bağlayın.
+4. **Sorunlar** listesine bakın. İlgilenmediğiniz siteyi gizleyebilirsiniz.
 
 ## Güvenlik
 
-- Müşterilerinize hiçbir şey göndermez, yalnızca size gösterir.
+- Müşterilerinize hiçbir şey göndermez, yalnızca size haber verir.
 - Siteye bir ziyaretçi gibi bakar, hiçbir şeyi değiştirmez.
 - Ayrıntılar: [Gizlilik](PRIVACY.md)
 

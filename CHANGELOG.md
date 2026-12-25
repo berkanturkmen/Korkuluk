@@ -1,5 +1,11 @@
 # Sürüm Notları
 
+## 0.2.0, 25 Aralık 2026
+
+- Site bozulunca ve düzelince size e-posta gelir. WISECP’de Telegram bağlıysa oradan da gelir.
+- **Deneme Haberi Gönder** ile ayarınızı hemen sınarsınız.
+- Yeni sürüm çıkınca modülün ekranında yazar.
+
 ## 0.1.0, 25 Aralık 2026
 
 İlk sürüm.
