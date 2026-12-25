@@ -10,6 +10,7 @@
 
 - **Deneme Haberi Gönder** haberi sıraya koymaz, hemen gönderir ve gerçek sonucu yazar.
 - Haber bazı alıcılara gitmezse ekranda görünür.
+- Denetimi süren site artık “henüz bakılmadı” demez, **Denetleniyor** yazar.
 
 ## 0.1.0, 25 Aralık 2026
 
