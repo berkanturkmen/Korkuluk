@@ -40,6 +40,7 @@ Görüntülerdeki kişiler ve kayıtlar uydurmadır.
 1. Sağdaki **Releases** (sürümler) bölümünden `Korkuluk-0.1.0.zip` dosyasını indirin.
 2. WISECP’de **Araçlar → Eklentiler** sayfasını açın, **Yeni Eklenti Yükle** ile bu dosyayı seçin.
 3. Modülü etkinleştirin. Sol menüde **Domatesli** başlığının altında açılır.
+4. WISECP’de **Ayarlar → Otomasyon** sayfasını açın ve zamanlanmış görevlerin çalıştığını denetleyin. Modül bilgilerini bu görevlerle yeniler.
 
 ## Başlarken
 
